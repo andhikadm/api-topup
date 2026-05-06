@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topup Game API | Documentation</title>
+    <meta name="description" content="Documentation for Sennzai Topup Game API. Check user ID validity for various games.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="glow-orb"></div>
+                <h2>Topup API</h2>
+                <span class="badge">v1.0</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <div class="nav-group">
+                    <h3>GAMES</h3>
+                    <ul id="endpoint-list">
+                        <!-- Populated dynamically -->
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <header class="topbar">
+                <h1 id="page-title">Introduction</h1>
+                <div class="status-indicator">
+                    <span class="ping"></span>
+                    API is Online
+                </div>
+            </header>
+
+            <div class="content-body" id="content-area">
+                <!-- Content injected here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Template for Welcome Page -->
+    <template id="tpl-welcome">
+        <div class="glass-card welcome-card">
+            <h2>Welcome to Topup Game API</h2>
+            <p>This API provides endpoints to validate player IDs across multiple popular games. It ensures that the target account exists before processing any top-up transactions.</p>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="icon">🚀</span>
+                    <h4>Fast & Reliable</h4>
+                    <p>Sub-second response times for real-time validation.</p>
+                </div>
+                <div class="info-item">
+                    <span class="icon">🔒</span>
+                    <h4>Secure</h4>
+                    <p>Protected endpoints and safe data handling.</p>
+                </div>
+                <div class="info-item">
+                    <span class="icon">🎮</span>
+                    <h4>Multi-Game</h4>
+                    <p>Support for MLBB, Free Fire, Genshin Impact, and more.</p>
+                </div>
+            </div>
+
+            <div class="code-block mt-4">
+                <div class="code-header">Base URL</div>
+                <pre><code>https://api.yourdomain.com/api/v1/games</code></pre>
+            </div>
+        </div>
+    </template>
+
+    <!-- Template for Endpoint Page -->
+    <template id="tpl-endpoint">
+        <div class="endpoint-view">
+            <div class="glass-card mb-4">
+                <div class="endpoint-header">
+                    <span class="method-badge post">POST</span>
+                    <span class="endpoint-url" id="ep-url"></span>
+                </div>
+                <p class="endpoint-desc" id="ep-desc"></p>
+            </div>
+
+            <div class="grid-layout">
+                <!-- Request Setup -->
+                <div class="col-request">
+                    <div class="glass-card">
+                        <h3>Try it Out</h3>
+                        <form id="api-form" class="api-form">
+                            <!-- Input fields injected here -->
+                            <div id="form-inputs"></div>
+                            <button type="submit" class="btn-primary" id="btn-submit">
+                                <span>Send Request</span>
+                                <div class="loader hidden"></div>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="glass-card mt-4">
+                        <h3>Request Body</h3>
+                        <div class="code-block">
+                            <pre><code id="req-code-sample"></code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Response Area -->
+                <div class="col-response">
+                    <div class="glass-card h-full">
+                        <div class="response-header">
+                            <h3>Response</h3>
+                            <span class="status-code" id="res-status">Waiting...</span>
+                        </div>
+                        <div class="code-block response-block">
+                            <pre><code id="res-body">{
+  "message": "Send a request to see the response here."
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <script src="/script.js"></script>
+</body>
+</html>
