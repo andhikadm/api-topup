@@ -3,6 +3,6 @@ import * as hokController from "./hok.controller";
 
 const router = Router();
 
-router.post("/check-user", hokController.getHOKUserInfo);
+router.post("/", hokController.getHOKUserInfo);
 
 export default router;

@@ -3,6 +3,6 @@ import * as hsrController from "./hsr.controller";
 
 const router = Router();
 
-router.post("/check-user", hsrController.getHSRUserInfo);
+router.post("/", hsrController.getHSRUserInfo);
 
 export default router;

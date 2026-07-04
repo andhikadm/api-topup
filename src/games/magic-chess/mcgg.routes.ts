@@ -3,6 +3,6 @@ import * as mcggController from "./mcgg.controller";
 
 const router = Router();
 
-router.post("/check-user", mcggController.getMCGGUserInfo);
+router.post("/", mcggController.getMCGGUserInfo);
 
 export default router;
