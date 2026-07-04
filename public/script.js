@@ -2,7 +2,7 @@ const endpoints = [
     {
         id: "mobile-legends",
         name: "Mobile Legends",
-        url: "/api/v1/games/mobile-legends/check-user",
+        url: "/v1/games/mobile-legends",
         desc: "Validates Mobile Legends User ID and Zone ID.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 12345678", label: "User ID" },
@@ -12,7 +12,7 @@ const endpoints = [
     {
         id: "free-fire",
         name: "Free Fire",
-        url: "/api/v1/games/free-fire/check-user",
+        url: "/v1/games/free-fire",
         desc: "Validates Free Fire User ID.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 1234567890", label: "User ID" }
@@ -21,7 +21,7 @@ const endpoints = [
     {
         id: "magic-chess",
         name: "Magic Chess",
-        url: "/api/v1/games/magic-chess/check-user",
+        url: "/v1/games/magic-chess",
         desc: "Validates Magic Chess User ID and Zone ID.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 12345678", label: "User ID" },
@@ -31,7 +31,7 @@ const endpoints = [
     {
         id: "pubg-mobile",
         name: "PUBG Mobile",
-        url: "/api/v1/games/pubg-mobile/check-user",
+        url: "/v1/games/pubg-mobile",
         desc: "Validates PUBG Mobile User ID.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 5123456789", label: "User ID" }
@@ -40,7 +40,7 @@ const endpoints = [
     {
         id: "genshin-impact",
         name: "Genshin Impact",
-        url: "/api/v1/games/genshin-impact/check-user",
+        url: "/v1/games/genshin-impact",
         desc: "Validates Genshin Impact User ID and Server.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 800123456", label: "User ID" },
@@ -50,7 +50,7 @@ const endpoints = [
     {
         id: "honkai-starrail",
         name: "Honkai Star Rail",
-        url: "/api/v1/games/honkai-starrail/check-user",
+        url: "/v1/games/honkai-starrail",
         desc: "Validates Honkai Star Rail User ID and Server.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 800123456", label: "User ID" },
@@ -60,7 +60,7 @@ const endpoints = [
     {
         id: "honor-of-kings",
         name: "Honor of Kings",
-        url: "/api/v1/games/honor-of-kings/check-user",
+        url: "/v1/games/honor-of-kings",
         desc: "Validates Honor of Kings User ID.",
         fields: [
             { name: "userId", type: "text", placeholder: "e.g., 1234567890", label: "User ID" }

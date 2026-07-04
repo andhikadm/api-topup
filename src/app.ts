@@ -10,6 +10,6 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, "../public")));
 
 // Register All Game Routes
-app.use("/api/v1/games", gameRoutes);
+app.use("/v1/games", gameRoutes);
 
 export default app;

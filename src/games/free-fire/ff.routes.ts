@@ -3,6 +3,6 @@ import * as ffController from "./ff.controller";
 
 const router = Router();
 
-router.post("/check-user", ffController.getFFUserInfo);
+router.post("/", ffController.getFFUserInfo);
 
 export default router;
